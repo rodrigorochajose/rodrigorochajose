@@ -1,16 +1,69 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Rodrigo Rocha José
 
-<!--
-**rodrigorochajose/rodrigorochajose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor Full Stack apaixonado por construir soluções completas — do backend à interface.
 
-Here are some ideas to get you started:
+Atuo principalmente com **Typescript, Node.js e React**, desenvolvendo aplicações web e desktop com foco em performance, arquitetura limpa e experiência do usuário.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Sobre mim
+
+Sou movido por resolver problemas complexos com soluções simples e bem estruturadas.
+
+Tenho experiência com:
+
+- Desenvolvimento de aplicações web modernas
+- Sistemas desktop com integração de hardware (SDKs)
+- Migração e modernização de sistemas legados
+- APIs REST escaláveis
+- Integração entre diferentes bancos de dados
+- Projetos que exigem performance e estabilidade
+
+Gosto de código limpo, boas práticas, design patterns e arquitetura bem definida.
+
+---
+
+## 🛠 Minha Stack
+
+### 🧠 Backend
+- Node.js
+- TypeScript
+- NestJS
+- Express
+- Fastify
+- Prisma / TypeORM / DrizzleORM
+- C# / .NET
+- Entity Framework
+- ASP Classic
+
+### 🎨 Frontend
+- React
+- TypeScript
+- JavaScript
+- HTML5 / CSS3
+- TailwindCSS
+- Chakra UI
+
+### 🗄 Banco de Dados
+- FirebirdSQL
+- PostgreSQL
+- SQL Server
+- MySQL
+- Oracle
+- MongoDB
+
+### ⚙️ DevOps & Ferramentas
+- Docker
+- Kubernetes
+- GitHub Actions
+- Git
+- Bitbucket
+
+### 📊 Data & Automação
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Selenium
+
+---
